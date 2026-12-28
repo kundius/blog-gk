@@ -85,6 +85,11 @@ export const Header = () => {
 
   return (
     <>
+      <div className={styles.headerDecor} aria-hidden="true">
+        <div className={styles.branchLeft} />
+        <div className={styles.baublesRight} />
+        <div className={styles.bowTop} />
+      </div>
       <div className={styles.headerTop} />
       <div ref={barRef} className={styles.bar}>
         <Container>
@@ -127,6 +132,21 @@ export const Header = () => {
             </div>
             <Link href="/" className={styles.logo}>
               <Image src="/images/logo.png" alt="Блог Галины Кундиус" width={116} height={116} />
+              <svg className={styles.santaHat} viewBox="0 0 104 84" aria-hidden="true">
+                <path
+                  d="M13 54C16 26 36 8 62 12c16 2 28 8 34 12-12 4-18 12-20 30Z"
+                  fill="#cf3838"
+                />
+                <path
+                  d="M62 12c16 2 28 8 34 12-12 4-18 12-20 30H58c8-14 8-28 4-42Z"
+                  fill="#a82828"
+                  opacity="0.4"
+                />
+                <circle cx="95" cy="24" r="10.5" fill="#ffffff" />
+                <path d="M87 20a10 10 0 0 1 16 6 10.5 10.5 0 0 1-15 7c4-4 4-9-1-13Z" fill="#e9e5de" />
+                <rect x="8" y="51" width="68" height="18" rx="9" fill="#ffffff" />
+                <path d="M10 60c12 4 42 4 64 0a9 9 0 0 1-7 9H17a9 9 0 0 1-7-9Z" fill="#e9e5de" />
+              </svg>
             </Link>
             <div className={styles.search}>
               <Search />

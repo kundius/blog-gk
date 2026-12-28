@@ -32,6 +32,7 @@ export const Footer = () => {
     <div className={styles.Wrapper}>
       <Container>
         <div className={`${styles.Primary} transition duration-300 ease-out flex flex-wrap lg:flex-nowrap justify-between items-start gap-12`}>
+          <div className={styles.PineDecor} aria-hidden="true" />
           <div>
             <FooterMenu
               section={{

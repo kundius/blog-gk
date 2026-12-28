@@ -7,6 +7,68 @@
   position: relative;
 }
 
+.headerDecor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  pointer-events: none;
+  user-select: none;
+}
+
+.branchLeft,
+.baublesRight,
+.bowTop {
+  position: absolute;
+  background-repeat: no-repeat;
+  background-position: 50% 50%;
+  background-size: contain;
+}
+
+.branchLeft {
+  right: 20px;
+  top: -36px;
+  width: 428px;
+  height: 518px;
+  background-image: url('/images/ng-left-top-1-red.png');
+}
+
+.baublesRight {
+  left: 0;
+  top: -163px;
+  width: 297px;
+  height: 600px;
+  background-image: url('/images/ng-left-top-2-red.png');
+}
+
+.bowTop {
+  left: calc(50% - 153px);
+  top: 0;
+  width: 133px;
+  height: 42px;
+  background-image: url('/images/ng-middle-top-1.png');
+}
+
+.santaHat {
+  position: absolute;
+  top: -25%;
+  left: 50%;
+  z-index: 25;
+  width: 64%;
+  height: auto;
+  transform: rotate(28deg);
+  transform-origin: 40.4% 71.4%;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 4px rgb(0 0 0 / 16%));
+}
+
+@media (--max-lg) {
+  .headerDecor {
+    display: none;
+  }
+}
+
 .headerBottom {
   height: 60px;
   display: block;

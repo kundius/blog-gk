@@ -15,6 +15,18 @@ export const Hero = () => (
       </div>
 
       <div className={styles.Content}>
+        <div className={styles.SeasonBadge}>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+            />
+          </svg>
+          <span>С Новым годом! Вкусных праздников</span>
+        </div>
+
         <h1>
           Блог Галины Кундиус:<br />домашние рецепты и личный опыт
         </h1>

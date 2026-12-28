@@ -40,6 +40,25 @@
   }
 }
 
+.PineDecor {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: clamp(220px, 22vw, 300px);
+  aspect-ratio: 398 / 126;
+  background: url('/images/ng-right-top-1.png') no-repeat 50% 50%;
+  background-size: contain;
+  transform: scaleY(-1);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+@media (--below-lg) {
+  .PineDecor {
+    display: none;
+  }
+}
+
 .Secondary {
   position: relative;
   padding-top: 32px;

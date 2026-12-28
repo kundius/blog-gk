@@ -49,6 +49,25 @@
   transform: scale(var(--photo-zoom));
 }
 
+.SeasonBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #b43c3c;
+  background: rgb(211 109 109 / 10%);
+  border: 1px solid rgb(211 109 109 / 24%);
+}
+
+.SeasonBadge svg {
+  flex-shrink: 0;
+  color: #c94a4a;
+}
+
 .Content h1 {
   font-size: 2rem;
   line-height: 1.2;
@@ -118,6 +137,16 @@
 
 :global(.dark) .Photo {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+:global(.dark) .SeasonBadge {
+  color: #f3b4b4;
+  background: rgb(211 109 109 / 16%);
+  border-color: rgb(211 109 109 / 32%);
+}
+
+:global(.dark) .SeasonBadge svg {
+  color: #f0a3a3;
 }
 
 @media (--max-lg) {
